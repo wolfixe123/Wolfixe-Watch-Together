@@ -1,0 +1,21 @@
+[
+  {
+    "id": "2d4eaeac-ba7c-4904-a39c-895755ce8b99",
+    "username": "Wolfixe_x2",
+    "salt": "2ae417c5301cac303bfa80eece301b09",
+    "hash": "3f126fedd3ae1be33c851e1c452c0a85ad2ab6a5b548bbfb570d7c5439e301dfc051eeaf5a279763f0d2e9d4c8d98c4e20c08afcea5e181aa51e4cef00b11387",
+    "avatarUrl": "/uploads/avatars/2d4eaeac-ba7c-4904-a39c-895755ce8b99.jpg",
+    "sessionHash": "49fbf56ed8bdb310c13c26fcf305a02678c3ea44a6e91f737317b850b89a0222",
+    "platformRole": "owner",
+    "displayName": "Wolfixe_x2"
+  },
+  {
+    "id": "6ab12525-045e-4436-a3c7-3d83ec4dc301",
+    "username": "Testerbot",
+    "salt": "365ef123029cdda4f63780d65f867499",
+    "hash": "fbce5620011f1655538051e8bc823b55171e2e69d5bc0948a8ae287946c4e218c562860d4aeffde0927e388a2b42e8c8e4814100065f00af509396b28326504c",
+    "avatarUrl": "",
+    "sessionHash": "37a264c7e3f6fe5980048bddab05f576b9ef0f33eeed4fa5fc6a48d03623b1ea",
+    "displayName": "Testerbot"
+  }
+]
